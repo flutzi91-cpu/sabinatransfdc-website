@@ -265,7 +265,7 @@ function HomePage({ lang, t }) {
         <div className="orb orb-blue" /><div className="orb orb-red" />
         <div className="container hero-grid">
           <motion.div initial="hidden" animate="visible" variants={stagger} className="hero-copy">
-            <motion.div variants={fadeUp} className="badge"><ShieldCheck size={17} />{t.hero.badge}</motion.div>
+            <motion.div variants={fadeUp} className="badge"><ShieldCheck size={17} /><span>{t.hero.badge}</span></motion.div>
             <motion.h1 variants={fadeUp}>{t.hero.title}</motion.h1>
             <motion.p variants={fadeUp}>{t.hero.text}</motion.p>
             <motion.div variants={fadeUp} className="hero-buttons"><a href={mailto}><Button><Mail size={20} />{t.hero.primary}</Button></a><a href="#servicii"><Button variant="outline">{t.hero.secondary}<ArrowRight size={20} /></Button></a></motion.div>
