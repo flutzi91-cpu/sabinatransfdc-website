@@ -10,3 +10,5 @@ yarn-error.log*
 pnpm-debug.log*
 vite-dev*.log
 vite-dev.pid
+gh-auth*.log
+gcm-diagnose.log
