@@ -58,4 +58,4 @@ npm run preview
 
 ## Notă legală
 
-Textele juridice incluse sunt modele orientative. Înainte de publicarea finală, firma ar trebui să verifice Politica de confidențialitate, Politica cookies și Termenii și condițiile cu un specialist, mai ales dacă se adaugă Google Analytics, Meta Pixel sau alte instrumente de tracking.
+Textele juridice incluse sunt modele orientative. Site-ul include Google Analytics 4 pentru `sabinafdc.com` cu Measurement ID `G-WEE7MHETH1`, activat prin bannerul de consimțământ. Înainte de publicarea finală, firma ar trebui să verifice Politica de confidențialitate, Politica cookies și Termenii și condițiile cu un specialist, mai ales dacă se adaugă alte instrumente de tracking.
